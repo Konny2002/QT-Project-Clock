@@ -1,0 +1,87 @@
+/* Pomodoro dark theme */
+
+QMainWindow,
+#centralWidget {
+    background-color: #1E2127;
+}
+
+QWidget {
+    color: #ABB2BF;
+    font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+    font-size: 13px;
+}
+
+#titleLabel {
+    color: #FFFFFF;
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+#cycleLabel {
+    color: #6B7280;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+QPushButton {
+    background-color: #2C313A;
+    color: #E5E7EB;
+    border: none;
+    border-radius: 10px;
+    padding: 9px 22px;
+    font-size: 13px;
+    font-weight: 600;
+    min-width: 70px;
+}
+QPushButton:hover  { background-color: #3A4150; }
+QPushButton:pressed{ background-color: #4B5263; }
+
+#startBtn {
+    background-color: #98C379;
+    color: #1E2127;
+}
+#startBtn:hover  { background-color: #A6D085; }
+#startBtn:pressed{ background-color: #8AB36B; }
+
+QToolButton {
+    background: transparent;
+    color: #ABB2BF;
+    border: none;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 18px;
+}
+QToolButton:hover  { background-color: #2C313A; }
+QToolButton:pressed{ background-color: #3A4150; }
+
+/* Settings dialog */
+QDialog {
+    background-color: #1E2127;
+}
+
+QSpinBox {
+    background-color: #2C313A;
+    color: #E5E7EB;
+    border: 1px solid #3A4150;
+    border-radius: 6px;
+    padding: 4px 6px;
+    selection-background-color: #61AFEF;
+}
+QSpinBox:focus {
+    border: 1px solid #61AFEF;
+}
+
+QLabel {
+    background: transparent;
+}
+
+QMenuBar,
+QStatusBar {
+    background-color: #1E2127;
+    color: #ABB2BF;
+}
+QMenuBar::item:selected {
+    background-color: #2C313A;
+}
